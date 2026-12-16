@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>高次脳機能 病巣推定</title>
+<meta name="theme-color" content="#ECE6F7">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="高次脳病巣">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>高次脳機能 病巣推定</h1>
+  <nav id="tabs">
+    <button data-tab="att" class="active">注意</button>
+    <button data-tab="lang">言語</button>
+    <button data-tab="mem">記憶</button>
+    <button data-tab="vis">視空間</button>
+    <button data-tab="apx">失行</button>
+    <button data-tab="exe">遂行</button>
+    <button data-tab="oth">その他</button>
+    <button data-tab="res">結果</button>
+  </nav>
+</header>
+<main>
+  <div class="inputs" id="inputs">
+    <div id="mini" class="mini"></div>
+  </div>
+  <section id="p-res" class="panel"></section>
+</main>
+<footer>
+  <p>本ツールは臨床判断の補助であり、最終判断は医師が行ってください。病巣の推定は経験的な重み付けによる目安で、網羅的ではありません。</p>
+  <p>患者個人情報は入力・保存されません（入力内容は端末外に送信されません）。</p>
+</footer>
+<div id="toast" class="toast"></div>
+<script src="engine.js"></script>
+<script src="brain.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
